@@ -125,3 +125,41 @@ footer nav{display:flex;gap:14px;margin-top:6px}
   footer{padding:20px 48px 26px;padding-bottom:calc(26px + env(safe-area-inset-bottom));display:flex;justify-content:space-between;align-items:baseline}
   footer nav{margin-top:0}
 }
+
+/* ===== Nov 30, 2026 (F-A): the share cards, the crowd calendar, the five tabs with their screens ===== */
+.sec{margin:34px 0 0;padding-top:22px;border-top:1px solid var(--line)}
+.sec .kicker{margin:0;color:var(--accent)}
+.sec h2{font-family:var(--font-display);font-weight:800;font-size:var(--fs-swing);line-height:1.12;letter-spacing:-.015em;margin:6px 0 0;max-width:16ch}
+.sec .say{margin:12px 0 0;font-size:var(--fs-lead);line-height:1.4;max-width:34ch}
+.sec .fine{margin:12px 0 0;color:var(--muted);font-size:var(--fs-small);line-height:1.45}
+.cards{margin:20px 0 0;column-count:2;column-gap:12px} /* a wall: cards of any shape, no script */
+.cards figure{margin:0 0 14px;break-inside:avoid}
+.cards img{display:block;width:100%;height:auto;border-radius:var(--r-tile);box-shadow:var(--shadow-sm)}
+.cards figcaption{margin:7px 2px 0;color:var(--muted);font-size:var(--fs-meta);font-weight:600;line-height:1.3}
+.page{margin:20px 0 0}
+.page img{display:block;width:100%;height:auto;border-radius:var(--r-el);box-shadow:var(--shadow)}
+.tabs{margin:18px -20px 0;padding:0 20px 16px;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.tab{flex:none;width:60%;max-width:240px;scroll-snap-align:start}
+.tab .phone{border-radius:30px;padding:6px}
+.tab .screen{border-radius:24px}
+.tab .island{top:8px;width:62px;height:18px}
+.tab h3{font-family:var(--font-display);font-weight:800;font-size:var(--fs-lead);margin:14px 0 4px}
+.tab p{margin:0;color:var(--muted);font-size:var(--fs-small);line-height:1.45}
+.close{margin:34px 0 8px;padding-top:22px;border-top:1px solid var(--line)}
+.close .more-link{margin:0;font-size:var(--fs-title)}
+.close .under{margin-top:6px}
+@media (min-width: 700px) and (max-width: 859px){
+  .cards{column-count:3}
+  .tabs{margin-left:-32px;margin-right:-32px;padding-left:32px;padding-right:32px}
+}
+@media (min-width: 860px){
+  .sec,.close{grid-column:1 / -1}
+  .sec h2{font-size:36px;max-width:20ch}
+  .sec .say{font-size:19px;max-width:44ch}
+  .cards{column-count:4;column-gap:20px}
+  .cards figure{margin-bottom:22px}
+  .sec.cal{display:grid;grid-template-columns:.8fr 1.2fr;column-gap:40px;align-items:center}
+  .sec.cal .page{margin:0}
+  .tabs{margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:22px;overflow:visible}
+  .tab{width:auto;max-width:none}
+}
